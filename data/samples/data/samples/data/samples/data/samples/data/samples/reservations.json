@@ -1,0 +1,12 @@
+{
+  "_id": "676e1a000000000000000501",
+  "book": {
+    "bookId": "676e1a000000000000000101",
+    "title": "Effective Java"
+  },
+  "memberId": "676e1a000000000000000309",
+  "status": "queued",
+  "queuePosition": 1,
+  "createdAt": "2026-12-27T15:00:00Z",
+  "expiresAt": "2026-12-30T23:59:59Z"
+}
