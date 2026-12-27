@@ -1,0 +1,10 @@
+{
+  "_id": "676e1a000000000000000201",
+  "bookId": "676e1a000000000000000101",
+  "barcode": "LIB-AST-000412",
+  "branch": "Astana-Main",
+  "shelfLocation": "A-04-2",
+  "status": "available",
+  "condition": "good",
+  "acquiredAt": "2024-09-01T10:00:00Z"
+}
