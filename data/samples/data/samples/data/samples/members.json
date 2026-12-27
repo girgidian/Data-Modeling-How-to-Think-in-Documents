@@ -1,0 +1,18 @@
+{
+  "_id": "676e1a000000000000000301",
+  "cardNumber": "M-2026-00842",
+  "fullName": "Dana Sadvakasova",
+  "email": "dana.s@example.edu.kz",
+  "role": "student",
+  "status": "active",
+  "activeLoans": [
+    {
+      "loanId": "676e1a000000000000000401",
+      "bookId": "676e1a000000000000000101",
+      "title": "Effective Java",
+      "dueDate": "2027-01-10T23:59:59Z"
+    }
+  ],
+  "unpaidFinesKzt": 0,
+  "createdAt": "2025-09-01T09:00:00Z"
+}
