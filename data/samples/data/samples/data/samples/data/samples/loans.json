@@ -1,0 +1,21 @@
+{
+  "_id": "676e1a000000000000000401",
+  "member": {
+    "memberId": "676e1a000000000000000301",
+    "fullName": "Dana Sadvakasova",
+    "cardNumber": "M-2026-00842"
+  },
+  "copy": {
+    "copyId": "676e1a000000000000000201",
+    "barcode": "LIB-AST-000412",
+    "bookId": "676e1a000000000000000101",
+    "title": "Effective Java",
+    "isbn": "978-0134685991"
+  },
+  "status": "active",
+  "borrowedAt": "2026-12-27T12:15:00Z",
+  "dueDate": "2027-01-10T23:59:59Z",
+  "returnedAt": null,
+  "renewalsCount": 0,
+  "fineKzt": 0
+}
