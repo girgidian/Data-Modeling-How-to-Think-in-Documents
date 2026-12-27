@@ -1,0 +1,17 @@
+{
+  "_id": "676e1a000000000000000101",
+  "isbn": "978-0134685991",
+  "title": "Effective Java",
+  "authors": [
+    { "authorId": "676e1a000000000000000901", "name": "Joshua Bloch" }
+  ],
+  "categories": ["Programming", "Java"],
+  "publishedYear": 2018,
+  "stats": {
+    "totalCopies": 6,
+    "availableCopies": 4,
+    "activeReservations": 1,
+    "totalLoans": 148
+  },
+  "schemaVersion": 1
+}
