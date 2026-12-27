@@ -1,0 +1,7 @@
+erDiagram
+    BOOKS ||--o{ COPIES : "1:N (5-50)"
+    BOOKS }o--o{ AUTHORS : "M:N"
+    MEMBERS ||--o{ LOANS : "1:N (grows)"
+    COPIES ||--o{ LOANS : "1:N (grows)"
+    BOOKS ||--o{ RESERVATIONS : "1:N"
+    MEMBERS ||--o{ RESERVATIONS : "1:N"
