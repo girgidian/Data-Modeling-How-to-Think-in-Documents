@@ -1,0 +1,6 @@
+erDiagram
+    books ||--o{ copies : "bookId (1:N)"
+    books ||--o{ reservations : "book.bookId (1:N)"
+    members ||--o{ loans : "member.memberId (1:N)"
+    copies ||--o{ loans : "copy.copyId (1:N)"
+    members ||--o{ reservations : "memberId (1:N)"
